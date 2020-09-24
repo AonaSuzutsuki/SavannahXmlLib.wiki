@@ -31,7 +31,7 @@ This declaration is used in SavannahXmlWriter.
 
 
 # Nodes
-Get the node as [SavannahXmlNode](../Node/Node.md).
+Get the node as [SavannahXmlNode](./Node).
 
 
 ## Get the root node
