@@ -1,5 +1,5 @@
 Contents  
-- [Reader](./Reader)
-  - [Reader](./Reader)
-  - [Reader](./ReaderNode)
-- [Node](./Node)
+- [SavannahXmlReader](./Reader)
+  - [Create Reader](./Reader)
+  - [Get the node](./ReaderNode)
+- [SavannahXmlNode](./Node)
